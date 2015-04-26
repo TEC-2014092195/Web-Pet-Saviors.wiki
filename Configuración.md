@@ -1,0 +1,4 @@
+### Servidor Local
+Para el servidor local se debe utilizar alguno que soporte php 5.5 para la utilización de sus funciones oci8, en este caso se requirió del servidor **[WampServer](http://www.wampserver.com/)**. Para habilitar oci8 depende del motor de bases de datos, para este proyecto se utilizó el motor de **[Oracle Database 11g Release 2 (x64)](http://www.oracle.com/technetwork/database/enterprise-edition/downloads/112010-win64soft-094461.html)**, por lo que en las configuraciones de PHP del servidor se debe habilitar la extensión `php_oci8_11g`.
+### Scripts de la Base de Datos
+Para que funcione el proyecto se deben ejecutar todos los scripts ubicados en la carpeta `/Scripts_Sql` siguiendo la enumeración de cada script donde se incluye el TableSpace y el Schema llamado `PetSaviors` con la contraseña `PetSaviors`.
