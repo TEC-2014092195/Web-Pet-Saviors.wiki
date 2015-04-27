@@ -29,4 +29,8 @@
 
 * **PetSaviorsApp - Service `masterService`** Encargada de almacenar los datos del usuario con la función `getUsuarioInfo`, a la hora de almacenar la variable `user` en el sessionStorage se hace una codificación a al formato json con la función `JSON.stringify`, para de decodificarlo se utiliza `JSON.parse`.
 
+* **PetSaviorsApp - Service `registroService`** Contiene la función `crear` que crea un usuario nuevo en la base de datos y limpia los formularios utilizados con la función [$setPristine](https://docs.angularjs.org/api/ng/type/form.FormController).
 
+* **PetSaviorsApp - Service `editarperfilService`** Utiliza su función `datosModificados` para hacer un UPDATE del usuario y actualizar las variables del sessionStorage. La función `datosIguales` solamente le informa al usuario que no ocurrió ningún cambio en los datos.
+
+* **PetSaviorsApp - Service `sessionService`** Sus funciones `set`, `get` y `destroy` están ligadas al sessionStorage para modificarlo.
