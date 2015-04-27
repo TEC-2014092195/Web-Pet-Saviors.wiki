@@ -13,4 +13,12 @@
 
 * **PetSaviorsApp - Controller `inicioCtrl`** Utiliza la función `ingresar` para inicializar el sessionStorage y verificar si el usuario inició sesión o no.
 
-* **PetSaviorsApp - Controller `loginCtrl`** hace un llamado a `loginService` con la función `login` que hace un post de los datos ingresados en el login y si se encuentra en la base de datos almacena una variable user en el sessionstorage que contiene los datos temporales del usuario.
+* **PetSaviorsApp - Controller `loginCtrl`** Hace un llamado a `loginService` con la función `login` que hace un post de los datos ingresados en el login y si se encuentra en la base de datos almacena una variable user en el sessionstorage que contiene los datos temporales del usuario.
+
+* **PetSaviorsApp - Controller `registroCtrl`** Funciona con la función `crear` que hace un llamado al registroService que recibe como parámetro los datos del nuevo usuario.
+
+* **PetSaviorsApp - Controller `homeCtrl`** Básicamente sus funciones son llamadas por [ngHref](https://docs.angularjs.org/api/ng/directive/ngHref) y permite cambiar el [$location.path](https://docs.angularjs.org/api/ng/service/$location).
+
+* **PetSaviorsApp - Controller `perfilCtrl`** A la hora de que la página que utiliza este controlador carga se acciona el [ng-init](http://www.w3schools.com/angular/angular_directives.asp) con la función `inicializar` que almacena en `$scope.masterUsuario` la información del usuario almacenada en el sessionStorage, debido a que el `$scope` de AngularJS se actualiza cada vez que se refresca la página  Y prácticamente las otras funciones cambian el `$location.path` de la app.
+
+* **PetSaviorsApp - Controller `editarperfilCtrl`** Al igual que `perfilCtrl` utiliza una función para inicializar las variables y campos necesarios, realiza dos copias de la información del usuario para que, cuando se verifiquen si en realidad se modificaron los datos o se quedaron sin modificar. La función `booleanos` transforma los datos de los checkbox de valores `true` o `false` a `1` o `0`, esto porque en la base de datos los valores booleanos se almacenan de esa manera. La función `verificarDatos` transforma el dato Telefono a entero porque los input's solo contienen string's y compara los objetos copiados para verificar modificaciones y si se han hecho ediciones en `$scope.editadoUsuario` se llama a la función del `editarperfilService.datosModificados` que actualiza los datos del usuario.
