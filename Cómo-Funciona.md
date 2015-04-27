@@ -7,11 +7,11 @@
 
 * **Módulo Angular `PetSaviorsApp`** Este maneja los controladores, servicios, rutas, permisos y todo lo relevante a manejo de variables y funciones.
 
-* **PetSaviorsApp `config`** Utiliza el módulo **[ngRoute](https://docs.angularjs.org/api/ngRoute)** para manejar las rutas de acceso de la aplicación, básicamente utiliza la estructura `$routeProvider.when(path,route||template)`, cada vez que se cambia el `path` se le asigna una estructura, su controlador y el estilo (css), actualizando así el `ng-view` del `index.html`.
+* **PetSaviorsApp `config`** Utiliza el módulo [ngRoute](https://docs.angularjs.org/api/ngRoute) para manejar las rutas de acceso de la aplicación, básicamente utiliza la estructura `$routeProvider.when(path,route||template)`, cada vez que se cambia el `path` se le asigna una estructura, su controlador y el estilo (css), actualizando así el `ng-view` del `index.html`.
 
 * **PetSaviorsApp `run`** Verifica que el usuario haya iniciado sesión, de lo contrario no tendrá acceso a los demás path de la aplicación.
 
-* **PetSaviorsApp - Controller `inicioCtrl`** Utiliza la función `ingresar` para inicializar el sessionStorage y verificar si el usuario inició sesión o no.
+* **PetSaviorsApp - Controller `inicioCtrl`** Utiliza la función `ingresar` para inicializar la variable `islogged` del sessionStorage.
 
 * **PetSaviorsApp - Controller `loginCtrl`** Hace un llamado a `loginService` con la función `login` que hace un post de los datos ingresados en el login y si se encuentra en la base de datos almacena una variable user en el sessionstorage que contiene los datos temporales del usuario.
 
@@ -25,3 +25,4 @@
 
 * **PetSaviorsApp - Controller `registrarmascotaCtrl`** En su función de `inicializar` carga los datos de todos los tipos de mascota de la base y llama a la función `getRazaAnimal` que cada vez que se elige a un tipo de animal, se toman de la base de datos todas las razas de ese tipo de animal. La función `crear` almacena en la base de datos la nueva mascota.
 
+* **PetSaviorsApp - Service `Service`** 
