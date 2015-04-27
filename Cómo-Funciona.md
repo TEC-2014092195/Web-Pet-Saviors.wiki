@@ -25,4 +25,8 @@
 
 * **PetSaviorsApp - Controller `registrarmascotaCtrl`** En su función de `inicializar` carga los datos de todos los tipos de mascota de la base y llama a la función `getRazaAnimal` que cada vez que se elige a un tipo de animal, se toman de la base de datos todas las razas de ese tipo de animal. La función `crear` almacena en la base de datos la nueva mascota.
 
-* **PetSaviorsApp - Service `Service`** 
+* **PetSaviorsApp - Service `loginService`** Hay una función llamada `login` que verifica que el usuario existe en la base de datos y almacena en el `sessionStorage` la variable de datos del usuario y un identificador `islogged`. La función `logout` destruye los datos del sessionStorage. Y la función `islogged` verifica que el usuario este loggeado o no.
+
+* **PetSaviorsApp - Service `masterService`** Encargada de almacenar los datos del usuario con la función `getUsuarioInfo`, a la hora de almacenar la variable `user` en el sessionStorage se hace una codificación a al formato json con la función `JSON.stringify`, para de decodificarlo se utiliza `JSON.parse`.
+
+
