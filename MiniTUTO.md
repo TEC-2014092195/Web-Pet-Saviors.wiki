@@ -1,11 +1,13 @@
 ## Agregar una Página
 ### Paso 1
 ![](https://cloud.githubusercontent.com/assets/7193395/7359056/a5e2a7a0-ecf7-11e4-89c0-d2756976462a.png)
+[Ampliar Imagen](https://cloud.githubusercontent.com/assets/7193395/7359056/a5e2a7a0-ecf7-11e4-89c0-d2756976462a.png)
 
 Agregar en `partials` el html con el tag de la página como sale en la imagen cambiando inicio por la página en la que trabajan.
 
 ### Paso 2
 ![](https://cloud.githubusercontent.com/assets/7193395/7359058/a5e569fe-ecf7-11e4-99dd-e4c52bafc74e.png)
+
 
 Poner en `js/directives` lo mismo de la imagen solo cambiando todo lo que diga inicio y guardarla como `.js`.
 
@@ -17,7 +19,7 @@ En `partials/templates` usar el formato de `nombre_página.tmp.html` y muy impor
 ### Paso 4
 ![](https://cloud.githubusercontent.com/assets/7193395/7359059/a5e6549a-ecf7-11e4-86b2-ffe88cb24c45.png)
 
-En index.html hay comentarios que dicen directives, controllers y services agragar ahí la ruta del archivo .js del paso 2.
+En index.html hay comentarios que dicen directives, controllers y services agregar ahí la ruta del archivo .js del paso 2.
 
 ### Paso 5
 
