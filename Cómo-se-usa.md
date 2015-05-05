@@ -37,3 +37,4 @@ Si usted no está registrado, entonces deberá hacerlo en la parte que dice: “
 
 Bienvenido a la página principal de Pet Saviors. Desde aquí, y con su usuario, usted podrá acceder a todas las funciones de la página. De manera incial, usted podrá ver un cuadro en donde se exponen diferentes funciones, y además, más abajo, también se muestran algunas de las características más importantes de la página.
 
+**[Figura 4 - Página principal](https://cloud.githubusercontent.com/assets/8398280/7484680/be840d56-f348-11e4-8dd8-cb80045fb5bc.JPG)**
