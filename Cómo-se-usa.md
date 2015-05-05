@@ -33,10 +33,7 @@ Si usted no está registrado, entonces deberá hacerlo en la parte que dice: “
 
 **[Figura 3 - Mensaje de error](https://cloud.githubusercontent.com/assets/7193395/7483913/8a7d0b3c-f340-11e4-8f21-780c674ef96c.png)**
 
-## Nuevo 
+### Página Principal 
 
+Bienvenido a la página principal de Pet Saviors. Desde aquí, y con su usuario, usted podrá acceder a todas las funciones de la página. De manera incial, usted podrá ver un cuadro en donde se exponen diferentes funciones, y además, más abajo, también se muestran algunas de las características más importantes de la página.
 
-asdlasjdljasdklals
-
-
-![Figura 5](https://cloud.githubusercontent.com/assets/7193395/7483827/a7c72908-f33f-11e4-91f7-70036ec5a15d.png)
