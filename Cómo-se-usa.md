@@ -33,4 +33,10 @@ Si usted no está registrado, entonces deberá hacerlo en la parte que dice: “
 
 **[Figura 3 - Mensaje de error](https://cloud.githubusercontent.com/assets/7193395/7483913/8a7d0b3c-f340-11e4-8f21-780c674ef96c.png)**
 
-## 
+## Nuevo 
+
+
+asdlasjdljasdklals
+
+
+![Figura 5](https://cloud.githubusercontent.com/assets/7193395/7483827/a7c72908-f33f-11e4-91f7-70036ec5a15d.png)
