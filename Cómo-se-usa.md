@@ -1,5 +1,3 @@
-[Imagen 4 - Página de incio](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)# **Guía de usuario**
-
 ### Introducción
 
 El objetivo de este documento es instruir a cualquier persona que utilizará la página web de adopciones de la aplicación PetSaviors para los fines necesarios. PetSaviors es una pequeña organización orientada al cuido y rescate de diferentes animales que no tienen un hogar o lugar adecuado para vivir. Dentro de nuestros objetivos principales, está encontrar otras personas que podrían bien ser rescatistas y poner en adopción a los animales, o por el contrario ser adoptantes y darles una mejor viva a su nueva mascota.
@@ -37,4 +35,6 @@ Si usted no está registrado, entonces deberá hacerlo en la parte que dice: “
 
 Bienvenido a la página principal de Pet Saviors. Desde aquí, y con su usuario, usted podrá acceder a todas las funciones de la página. De manera incial, usted podrá ver un cuadro en donde se exponen diferentes funciones, y además, más abajo, también se muestran algunas de las características más importantes de la página.
 
-[Imagen 4 - Página de inicio](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)
+![Figura 4](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)
+
+[Figura 4 - Página principal](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)
