@@ -1,4 +1,4 @@
-# **Guía de usuario**
+[Imagen 4 - Página de incio](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)# **Guía de usuario**
 
 ### Introducción
 
