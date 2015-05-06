@@ -34,3 +34,25 @@
 * **PetSaviorsApp - Service `editarperfilService`** Utiliza su función `datosModificados` para hacer un UPDATE del usuario y actualizar las variables del sessionStorage. La función `datosIguales` solamente le informa al usuario que no ocurrió ningún cambio en los datos.
 
 * **PetSaviorsApp - Service `sessionService`** Sus funciones `set`, `get` y `destroy` están ligadas al sessionStorage para modificarlo.
+
+### Funciones de PHP - OCI8
+
+* **PHP - Funciones Generales `file_get_contents('php://input')`** Funciona como receptor del parámetro enviado por el `Ctrl` o el `Service`, para decodificar el parámetro se utiliza la función `json_decode()`.
+
+* **PHP - Funciones Generales `oci_connect()`**  Establece la conexión con la base de datos mediante el usuario, contraseña, servidor dedicado y codificación, por ejemplo `oci_connect('PetSaviors', 'PetSaviors', 'localhost/DBPrueba', 'AL32UTF8')`.
+
+* **PHP - Funciones Generales `oci_parse($conn, $sql)`**  Enlaza la conexión con la instrucción de SQL que se almacenó en la variable `$sql`. El resultado se almacena en una variable llamada `$stid`.
+
+* **PHP - Funciones Generales `oci_bind_by_name($stid, ':ID', $Objeto->variable)`**  Enlaza los datos con la sentencia SQL o dicho de otra forma reemplaza los espacios variables con el contenido de los parámetros que obtuvo en `$Objeto`.
+
+* **PHP - Funciones Generales `oci_execute($stid)`**  Ejecuta la instrucción `$stid`, que está compuesta por la conexión a la base y la sentencia SQL.
+
+* **PHP - Funciones Generales `oci_free_statement($stid)` y `oci_close($conn)`**  Ejecutados en ese orden libera el oci_parse() previo y cierra la conexión a la base.
+
+* **PHP - Funciones Generales `session_start()`**  Es requerida para la utilización del `sessionStorage` en donde se almacenan los datos cargados del usuario que inició sesión.
+
+* **PHP - Funciones Generales `$_SESSION`**  Variable que maneja el sessionStorage a través de PHP.
+
+* **PHP - Funciones Generales `oci_fetch_array($stid, OCI_BOTH + OCI_RETURN_NULLS)`**  Convierte en un objeto de tipo lista o arreglo el resultado de la consulta que se ejecutó en la base.
+
+* **PHP - Funciones Generales `echo(utf8_encode ($outp))`**  
