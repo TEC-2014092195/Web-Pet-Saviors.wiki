@@ -68,11 +68,16 @@ Al dar click en '¡Explore todas las mascotas!', podrá ver todos los registros 
 
 El otro botón que es importante mencionar es '¡Adóptelo!', el cual abre una ventana con un formulario con el que podrá llenar los datos que el usuario dejó para conocer las disponibilidades y qué tan apto es usted como usuario. Una vez que se ha llenado esta solicitud, al dar click en enviar solicitud se hará una notificación que llegará al usuario asociado a la mascota en cuestión, y él podrá evaluar las respuestas de ese formulario. Una vez enviada la solicitud, sólo queda esperar y estar atento a que el otro usuario acepte la solicitud, si lo considera conveniente. Lo conveniente es que el usuario al que envió la solicitud se ponga en contacto con usted. Una vez que el usuario acepte la solicitud, la mascota habrá cambiado de manos en el sistema, y estará en su posesión. 
 
-Figura 9 Formulario de adopción
+![Figura 9](https://cloud.githubusercontent.com/assets/7193395/7487482/c3569704-f375-11e4-97d3-ad65772b0b1f.png)
+
+**[Figura 9 - Formulario de adopción](https://cloud.githubusercontent.com/assets/7193395/7487482/c3569704-f375-11e4-97d3-ad65772b0b1f.png)**
+
 
 En el desplegable de la tuerca de Configuración, al dar click en Ver Notificaciones, se mostrarán las solicitudes que se le han enviado a su usuario con respecto a una mascota. Al dar Ver Notificación, podrá ver las respuestas al formulario que llenó el usuario solicitante. Luego, al dar Aceptar se registra una adopción que puede visualizarse en el desplegable Explorar, en la opción 'Adopciones'. En caso de que deba realizarse una devolución, se presentará esta opción y al utilizarla volverá a cambiar de dueño hacia el usuario anterior. Recuerde que para nuestra aplicación es imposible cuantificar los motivos y comunicaciones por las que se llega a un acuerdo de adopción o a una devolución, por lo que sólo se registran los resultados de dichas comunicaciones. 
 
-Figura 10 Ver notificaciones
+![Figura 10](https://cloud.githubusercontent.com/assets/7193395/7487646/9dfb3110-f378-11e4-95b9-a35b08320418.png)
+
+**[Figura 10 - Notificaciones](https://cloud.githubusercontent.com/assets/7193395/7487646/9dfb3110-f378-11e4-95b9-a35b08320418.png)**
 Figura 11 Adopciones
 Figura 12 Devolución. 
 
