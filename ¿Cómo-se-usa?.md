@@ -61,7 +61,10 @@ La página de Mascotas es la tercera opción del desplegable Explorar de la barr
 
 Al dar click en '¡Explore todas las mascotas!', podrá ver todos los registros que tiene la aplicación ordenados por el mismo criterio de la página anterior, más una cantidad vasta de filtros para ver sólo los registros de mascotas que desea. Cuando la mascota que está visualizando es un registro suyo, o la mascota está asociada a su usuario, se presentará la opción de editar la información de la mascota, que lo llevará a una página similar a la que muestra los datos de la mascota pero con las entradas para los nuevos campos tanto en la mascota como en salud. 
 
-Figura 8 Ver todas las mascotas. 
+![Figura 8](https://cloud.githubusercontent.com/assets/7193395/7487347/08aa3f48-f373-11e4-94c2-1c3d5cf2c00d.png)
+
+**[Figura 8 - Ver todas las mascotas](https://cloud.githubusercontent.com/assets/7193395/7487347/08aa3f48-f373-11e4-94c2-1c3d5cf2c00d.png)**
+
 
 El otro botón que es importante mencionar es '¡Adóptelo!', el cual abre una ventana con un formulario con el que podrá llenar los datos que el usuario dejó para conocer las disponibilidades y qué tan apto es usted como usuario. Una vez que se ha llenado esta solicitud, al dar click en enviar solicitud se hará una notificación que llegará al usuario asociado a la mascota en cuestión, y él podrá evaluar las respuestas de ese formulario. Una vez enviada la solicitud, sólo queda esperar y estar atento a que el otro usuario acepte la solicitud, si lo considera conveniente. Lo conveniente es que el usuario al que envió la solicitud se ponga en contacto con usted. Una vez que el usuario acepte la solicitud, la mascota habrá cambiado de manos en el sistema, y estará en su posesión. 
 
