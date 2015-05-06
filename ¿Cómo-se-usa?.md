@@ -43,15 +43,21 @@ Bienvenido a la página principal de Pet Saviors. Desde aquí, y con su usuario,
 
 En el desplegable Explorar de la barra de navegación, la primer opción que se presenta es Registrar Mascota. Sólo es posible registrar una mascota cuando su usuario tiene privilegios de Rescatista, caso contrario se mostrará un mensaje de error. Si es Rescatista, se presentará la siguiente página con los campos que debe llenar para crear el reporte de la mascota encontrada o en adopción. Si desea compartir la experiencia en Twitter, y levantar la voz de la mascota registrada para agilizar el proceso de adopción, en esa página se presenta la posibilidad. 
 
-Figura 5
+![Figura 5](https://cloud.githubusercontent.com/assets/7193395/7486006/50c5684c-f35b-11e4-8e42-b8783695a4ae.png)
+
+**[Figura 5 - Registrar Mascota](https://cloud.githubusercontent.com/assets/7193395/7486006/50c5684c-f35b-11e4-8e42-b8783695a4ae.png)**
 
 La segunda opción del desplegable, es Usuarios. En esta página usted podrá visualizar a las personas registradas y utilizando la aplicación. Puede en cualquier momento filtrar a los usuarios por alguno de los campos que se presentan en la parte superior de la página. Estos datos sólo se pueden ver cuando se trata de un usuario estándar, y son un referente para contactarse con los usuarios si así se desea. 
 
-Figura 6 Usuarios
+![Figura 6](https://cloud.githubusercontent.com/assets/7193395/7486060/68b1834a-f35c-11e4-8e90-b94dafdff938.png)
+
+**[Figura 6 - Usuarios](https://cloud.githubusercontent.com/assets/7193395/7486060/68b1834a-f35c-11e4-8e90-b94dafdff938.png)**
 
 La página de Mascotas es la tercera opción del desplegable Explorar de la barra de navegación. Primero, se muestra una página de bienvenida en la que se muestran los últimos registros que se hay en la página, ordenados de más reciente a más antiguo. Si se da click en la opción de Más información en cualquiera de las mascotas, se muestra una página en la que se pueden ver los datos de la mascota en cuestión. 
+ 
+![Figura 7](https://cloud.githubusercontent.com/assets/7193395/7487346/08a8cc8a-f373-11e4-8225-7331b2d18b5e.png)
 
-Figura 7 Bienvenida a Mascotas 
+**[Figura 7 - Bienvenida Mascotas Registradas](https://cloud.githubusercontent.com/assets/7193395/7487346/08a8cc8a-f373-11e4-8225-7331b2d18b5e.png)**
 
 Al dar click en '¡Explore todas las mascotas!', podrá ver todos los registros que tiene la aplicación ordenados por el mismo criterio de la página anterior, más una cantidad vasta de filtros para ver sólo los registros de mascotas que desea. Cuando la mascota que está visualizando es un registro suyo, o la mascota está asociada a su usuario, se presentará la opción de editar la información de la mascota, que lo llevará a una página similar a la que muestra los datos de la mascota pero con las entradas para los nuevos campos tanto en la mascota como en salud. 
 
@@ -75,4 +81,3 @@ En el desplegable de la tuerca de Configuración, la opción Ver Perfil le permi
 
 Figura 14: Ver Perfil
 Figura 15: Editar Perfil
-
