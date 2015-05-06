@@ -37,7 +37,7 @@ Bienvenido a la página principal de Pet Saviors. Desde aquí, y con su usuario,
 
 ![Figura 4](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)
 
-[Figura 4 - Página principal](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)
+**[Figura 4 - Página principal](https://cloud.githubusercontent.com/assets/8398280/7484786/1312ff3e-f34a-11e4-8125-8daf90b7fc33.JPG)**
 
 ##Funciones de Pet Saviors
 
