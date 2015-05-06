@@ -55,4 +55,8 @@
 
 * **PHP - Funciones Generales `oci_fetch_array($stid, OCI_BOTH + OCI_RETURN_NULLS)`**  Convierte en un objeto de tipo lista o arreglo el resultado de la consulta que se ejecutó en la base.
 
-* **PHP - Funciones Generales `echo(utf8_encode ($outp))`**  
+* **PHP - Funciones Generales `$json[] = array_map("utf8_encode", $row)`**  Almacena en una variable de tipo lista el mapeo de la fila que se pasa por parámetro, si esa fila es cada una de las entradas resultantes de `oci_fetch_array` entonces se genera una matriz bidimensional con el contenido de la consulta.
+
+* **PHP - Funciones Generales `echo json_encode($json, JSON_UNESCAPED_UNICODE)`**  Codifica el parámetro al formato `JSON` con el que se facilita el trabajo con `Javascript`.
+
+Las funciones anteriores se combinan en los php que se ven en este repositorio para hacer las consultas apropiadas en la base y presentarlas en la página, hacer las ediciones, borrados y carga de datos desde las tablas correspondientes a las páginas respectivas, y llamadas a las funciones y procedimientos de los paquetes definidos en los scripts adjuntos. 
