@@ -1,6 +1,6 @@
 ### Modelo Relacional
-![Modelo Relacional PetSaviors](https://cloud.githubusercontent.com/assets/7193395/7340206/5533208a-ec45-11e4-927f-8a474ac79082.png)
-([Ampliar Imagen](https://cloud.githubusercontent.com/assets/7193395/7340206/5533208a-ec45-11e4-927f-8a474ac79082.png))
+![Modelo Relacional PetSaviors](https://cloud.githubusercontent.com/assets/7193395/7559542/ab270fac-f775-11e4-9200-a0fba2b011fd.png)
+(**[Ampliar Imagen](https://cloud.githubusercontent.com/assets/7193395/7559542/ab270fac-f775-11e4-9200-a0fba2b011fd.png)**)
 
 ### Estructura de directorios MVC
 ![Assets](https://cloud.githubusercontent.com/assets/7193395/7340270/fcebdd52-ec46-11e4-9203-9bc6142272e9.png)
