@@ -78,14 +78,28 @@ En el desplegable de la tuerca de Configuración, al dar click en Ver Notificaci
 ![Figura 10](https://cloud.githubusercontent.com/assets/7193395/7487646/9dfb3110-f378-11e4-95b9-a35b08320418.png)
 
 **[Figura 10 - Notificaciones](https://cloud.githubusercontent.com/assets/7193395/7487646/9dfb3110-f378-11e4-95b9-a35b08320418.png)**
-Figura 11 Adopciones
-Figura 12 Devolución. 
+
+![Figura 11 Adopciones](https://cloud.githubusercontent.com/assets/7193395/7740692/cee89de2-ff32-11e4-8801-c27587687979.png)
+
+**[Figura 11 Adopciones](https://cloud.githubusercontent.com/assets/7193395/7740692/cee89de2-ff32-11e4-8801-c27587687979.png)**
+
+![Figura 12 Devolución](https://cloud.githubusercontent.com/assets/7193395/7740723/2fd5d4e4-ff33-11e4-82e9-da90d2a5f838.png)
+
+**[Figura 12 Devolución](https://cloud.githubusercontent.com/assets/7193395/7740723/2fd5d4e4-ff33-11e4-82e9-da90d2a5f838.png)**
+
 
 En la opción Test de Recomendación en el desplegable, se entra a una página en la que aparecerán una serie de preguntas con las cuales se filtrarán todas las mascotas registradas en el sistema por sus diferentes características, según sus respuestas. Debe seguir los botones de Siguiente y Anterior tal y como se presenta sugestivamente en la página. 
 
-Figura 13 Test de recomendación
+![Figura 13 Test de recomendación](https://cloud.githubusercontent.com/assets/7193395/7740739/66db2372-ff33-11e4-9245-3e1c26ed3135.png)
+
+**[Figura 13 Test de recomendación](https://cloud.githubusercontent.com/assets/7193395/7740739/66db2372-ff33-11e4-9245-3e1c26ed3135.png)**
 
 En el desplegable de la tuerca de Configuración, la opción Ver Perfil le permite ver los campos de su usuario, y al darle Editar Perfil se le presentará una ventana similar a Ver Perfil pero que permite la edición de los campos de los usuarios. Para agregar una imagen a cualquiera de las páginas de edición, basta con pegar el URL de la imagen que desea incorporar al perfil, y salvar los cambios. 
 
-Figura 14: Ver Perfil
-Figura 15: Editar Perfil
+![Figura 14: Ver Perfil](https://cloud.githubusercontent.com/assets/7193395/7740896/43e551ba-ff35-11e4-8957-029a00624ab3.png)
+
+**[Figura 14: Ver Perfil](https://cloud.githubusercontent.com/assets/7193395/7740896/43e551ba-ff35-11e4-8957-029a00624ab3.png)**
+
+![Figura 15: Editar Perfil](https://cloud.githubusercontent.com/assets/7193395/7740900/47de238c-ff35-11e4-86b1-095b07132060.png)
+
+**[Figura 15: Editar Perfil](https://cloud.githubusercontent.com/assets/7193395/7740900/47de238c-ff35-11e4-86b1-095b07132060.png)**
